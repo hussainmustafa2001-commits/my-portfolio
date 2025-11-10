@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1e1e1e; /* dark background */
+  color: #fff; /* white text */
+  overflow: hidden;
+}

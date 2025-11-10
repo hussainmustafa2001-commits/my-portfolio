@@ -1,15 +1,3 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background-color: #1e1e1e; /* dark background */
-  color: #fff; /* white text */
-  overflow: hidden;
-}
-
 /* Hero container layout */
 .home-container {
   height: 100vh;
@@ -113,6 +101,13 @@ body {
   letter-spacing: 1px;
 }
 
+.btn-container {
+  display: flex;
+}
+
 .content-container {
-  margin-left: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 600px;
 }

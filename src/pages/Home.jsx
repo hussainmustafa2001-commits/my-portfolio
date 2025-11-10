@@ -15,9 +15,10 @@ function Home() {
           <h1 className="heroName">{portfolioInfo.name}</h1>
           <p className="heroRole">{portfolioInfo.role}</p>
           <p className="heroInto">{portfolioInfo.intro}</p>
-
-          <button className="exploreBtn">Explore</button>
-          <button className="hireMeBtn">Hire me</button>
+          <div className="btn-container">
+            <button className="exploreBtn">Explore</button>
+            <button className="hireMeBtn">Hire me</button>
+          </div>
         </div>
       </div>
     </div>
