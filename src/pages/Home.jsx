@@ -12,7 +12,10 @@ function Home() {
       </div>
       <div className="hero-right">
         <div className="content-container">
-          <h1 className="heroName">{portfolioInfo.name}</h1>
+          <h2>I'm</h2>
+          <h1 className="heroName">
+            Md <span>M</span>ustafa Hossain
+          </h1>
           <p className="heroRole">{portfolioInfo.role}</p>
           <p className="heroInto">{portfolioInfo.intro}</p>
           <div className="btn-container">

@@ -1,4 +1,19 @@
-/* Hero container layout */
+/**
+ * ============================================
+ * HOME PAGE STYLES
+ * ============================================
+ * Main hero section with split layout design
+ * Left: Profile image | Right: Hero content
+ */
+
+/* ============================================
+   HERO CONTAINER LAYOUT
+   ============================================ */
+
+/**
+ * Main container for the hero section
+ * Uses flexbox for horizontal split layout
+ */
 .home-container {
   height: 100vh;
   display: flex;
@@ -6,13 +21,23 @@
   justify-content: flex-start;
 }
 
-/* left section */
+/* ============================================
+   LEFT SECTION - PROFILE IMAGE
+   ============================================ */
+
+/**
+ * Left section container
+ * Takes up 50% of viewport width
+ */
 .hero-left {
   flex: 1 1 0%;
-  width: auto;
   height: 100vh;
 }
 
+/**
+ * Profile image styling
+ * Grayscale filter for aesthetic effect
+ */
 .hero-left img {
   height: 100%;
   width: 100%;
@@ -20,44 +45,129 @@
   filter: grayscale(100%);
 }
 
-/* hero-right section */
+/* ============================================
+   RIGHT SECTION - HERO CONTENT
+   ============================================ */
+
+/**
+ * Right section container
+ * Contains all hero text and CTA buttons
+ */
 .hero-right {
   flex: 1 1 0%;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: auto;
   height: 100vh;
   padding: 40px;
   background-color: #222;
 }
 
+/**
+ * Greeting text ("I'm")
+ */
+.hero-right h2 {
+  font-size: 50px;
+  font-weight: 500;
+}
+
+/* ============================================
+   HERO NAME STYLING
+   ============================================ */
+
+/**
+ * Main hero name element
+ * Features interactive hover effects with glow animation
+ */
 .heroName {
-  font-size: 80px;
+  font-size: 60px;
   font-weight: 700;
   color: white;
   line-height: 1.2;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-.hero-right h3 {
-  font-size: 24px;
-  color: #007bff; /* blue color */
-  margin-top: 10px;
+/**
+ * Hero name hover state
+ * Applies subtle glow, lift effect, and breathing animation
+ */
+.heroName:hover {
+  text-shadow: 0 0 15px rgba(128, 223, 243, 0.4),
+    0 0 25px rgba(128, 223, 243, 0.2);
+  transform: translateY(-2px);
+  letter-spacing: 1px;
+  animation: subtleGlow 2s ease-in-out infinite;
 }
 
+/**
+ * Keyframe animation for subtle glow effect
+ * Creates a breathing/pulsing glow on hover
+ */
+@keyframes subtleGlow {
+  0%,
+  100% {
+    text-shadow: 0 0 15px rgba(128, 223, 243, 0.4),
+      0 0 25px rgba(128, 223, 243, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(128, 223, 243, 0.5),
+      0 0 35px rgba(128, 223, 243, 0.3);
+  }
+}
+
+/**
+ * Highlighted letter in hero name
+ * Cyan accent color for visual interest
+ */
+.heroName span {
+  color: #80dff3;
+}
+
+/* ============================================
+   HERO TEXT CONTENT
+   ============================================ */
+
+/**
+ * General paragraph styling for hero section
+ */
 .hero-right p {
   margin-top: 20px;
   color: #ccc;
 }
 
+/**
+ * Role/title text with gradient effect
+ * Uses gradient text fill for modern look
+ */
 .heroRole {
-  font-size: 20px;
+  font-size: 30px;
   font-weight: 700;
+  background: linear-gradient(90deg, #80dff3, #00d4ff, #0099ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-/* Button styling */
+/* ============================================
+   CALL-TO-ACTION BUTTONS
+   ============================================ */
+
+/**
+ * Button container
+ * Horizontal layout with spacing between buttons
+ */
+.btn-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/**
+ * Base button styling
+ * Includes positioning for pseudo-element shine effect
+ */
 .hero-right button {
-  margin: 30px 30px 0 0;
   padding: 14px 28px;
   font-size: 16px;
   background-color: #fff;
@@ -68,15 +178,18 @@
   transition: all 0.4s ease;
   font-weight: 500;
   position: relative;
-  overflow: hidden;
+  overflow: hidden; /* Ensures shine effect stays within button bounds */
 }
 
-/* Shine animation effect */
+/**
+ * Shine animation pseudo-element
+ * Creates a sweeping light effect on hover
+ */
 .hero-right button::before {
   content: "";
   position: absolute;
   top: 0;
-  left: -100%;
+  left: -100%; /* Start position off-screen left */
   width: 100%;
   height: 100%;
   background: linear-gradient(
@@ -88,23 +201,34 @@
   transition: left 0.5s ease;
 }
 
+/**
+ * Trigger shine animation on hover
+ * Moves pseudo-element from left to right
+ */
 .hero-right button:hover::before {
-  left: 100%;
+  left: 100%; /* End position off-screen right */
 }
 
-/* Button hover effects */
+/**
+ * Button hover state effects
+ * Combines multiple visual effects for engaging interaction
+ */
 .hero-right button:hover {
   background-color: transparent;
   color: #fff;
-  transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
-  letter-spacing: 1px;
+  transform: translateY(-3px) scale(1.05); /* Lift and scale effect */
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3); /* Elevated shadow */
+  letter-spacing: 1px; /* Subtle text expansion */
 }
 
-.btn-container {
-  display: flex;
-}
+/* ============================================
+   CONTENT WRAPPER
+   ============================================ */
 
+/**
+ * Content container for hero text and buttons
+ * Constrains max width for optimal readability
+ */
 .content-container {
   display: flex;
   flex-direction: column;

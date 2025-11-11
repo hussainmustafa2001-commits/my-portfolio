@@ -1,5 +1,5 @@
 const portfolioInfo = {
-  name: "Md Mustafa Hosain",
+  name: "Md Mustafa Hossain",
   role: "Aspiring Frontend Developer",
   intro:
     "Crafting user interfaces with React; driven by strong JavaScript fundamentals.",
