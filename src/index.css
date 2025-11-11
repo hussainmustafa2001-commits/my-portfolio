@@ -1,13 +1,23 @@
 @import "tailwindcss";
 
+:root {
+  --max-width: 1200px;
+  --padding-horizontal: 40px;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 body {
-  background-color: #1e1e1e; /* dark background */
-  color: #fff; /* white text */
-  overflow: hidden;
+  background-color: #0a0e27;
+  color: #fff;
+  overflow-x: hidden;
 }
